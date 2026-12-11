@@ -7,7 +7,7 @@ import { recordAnalyticsEvent, recordSignupConfirmedIfPending, rememberPendingSi
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined
 const anon = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined
 export const supabaseConfigured = Boolean(url && anon)
-export const supabase: SupabaseClient | undefined = supabaseConfigured ? createClient(url!, anon!) : undefined
+export const supabase: SupabaseClient | undefined = supabaseConfigured ? createClient(url!, anon!, { auth: { storageKey: 'sb-kdwpmcdxapwecbfrvqtm-auth-token' } }) : undefined
 
 export async function getSession(): Promise<Session | null> {
   if (!supabase) return null

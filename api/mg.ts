@@ -1,4 +1,4 @@
-const MG_UPSTREAM = 'https://kdwpmcdxapwecbfrvqtm.supabase.co/functions/v1/mg-admin'
+const MG_UPSTREAM = 'https://score2.yhwlwl.xyz/functions/v1/mg-admin'
 
 function responseHeaders(isHtml: boolean): Headers {
   const headers = new Headers({
@@ -11,7 +11,7 @@ function responseHeaders(isHtml: boolean): Headers {
     headers.set('Content-Type', 'text/html; charset=utf-8')
     headers.set(
       'Content-Security-Policy',
-      "default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; style-src 'self' 'unsafe-inline'; connect-src 'self' https://*.supabase.co https://esm.sh; img-src 'self' data:; font-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
+      "default-src 'self'; script-src 'self' 'unsafe-inline' https://esm.sh; style-src 'self' 'unsafe-inline'; connect-src 'self' https://score2.yhwlwl.xyz https://*.supabase.co https://esm.sh; img-src 'self' data: https://score2.yhwlwl.xyz; font-src 'self' data:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
     )
   } else {
     headers.set('Content-Type', 'application/json; charset=utf-8')
